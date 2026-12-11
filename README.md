@@ -20,6 +20,16 @@ cargo install --git https://github.com/yancyuu/workmesh.git --locked
 
 Requires Rust 1.93+.
 
+### Build from source
+
+```bash
+git clone https://github.com/yancyuu/workmesh.git
+cd workmesh
+cargo build --release
+```
+
+The build output is at `target/release/workmesh`.
+
 ## Quick start
 
 ```bash
